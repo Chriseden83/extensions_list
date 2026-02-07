@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Noto Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./assets/fonts/static/NotoSans-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Noto Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("./assets/fonts/static/NotoSans-Medium.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Noto Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("./assets/fonts/static/NotoSans-Bold.ttf") format("truetype");
+}
+
+:root {
+  color-scheme: light;
+
+  /* Gradients */
+  --gradient-light: linear-gradient(180deg, #ebf2fc 0%, #eef8f9 100%);
+  --gradient-dark: linear-gradient(180deg, #040918 0%, #091540 100%);
+
+  /* Semantic colors (friendly names) */
+  --color-primary: var(--color-neutral-200);
+  --color-secondary-light: var(--color-neutral-0);
+  --color-secondary-dark: var(--color-neutral-100);
+  --color-accent: var(--color-red-400);
+  --color-accent-strong: var(--color-red-500);
+  --color-border: var(--color-neutral-200);
+  --color-surface-alt: var(--color-neutral-200);
+  --color-btn-bg: var(--color-neutral-0);
+  --color-text: var(--color-neutral-900);
+  --color-text-active: var(--color-neutral-0);
+  --color-danger: var(--color-red-700);
+  --color-toggle-active: var(--color-red-700);
+  --color-toggle-inactive: var(--color-neutral-300);
+
+  /* Theme gradients */
+  --gradient-page: var(--gradient-light);
+}
+
+.dark {
+  color-scheme: dark;
+
+  /* Semantic colors (friendly names) */
+  --color-primary: var(--color-neutral-900);
+  --color-secondary-light: var(--color-neutral-800);
+  --color-secondary-dark: var(--color-neutral-700);
+  --color-border: var(--color-neutral-600);
+  --color-btn-bg: var(--color-neutral-700);
+  --color-text: var(--color-neutral-0);
+  --color-text-active: var(--color-neutral-900);
+  --color-toggle-inactive: var(--color-neutral-600);
+
+  /* Theme gradients */
+  --gradient-page: var(--gradient-dark);
+}
+
+@theme {
+  --font-sans:
+    "Noto Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Colors */
+  /* Variables */
+  --color-neutral-0: #fbfdfe;
+  --color-neutral-100: #eeeeee;
+  --color-neutral-200: #d6e2f5;
+  --color-neutral-600: #535868;
+  --color-neutral-700: #2f364b;
+  --color-neutral-800: #202535;
+  --color-neutral-900: #091540;
+  --color-red-400: #f25c54;
+  --color-red-500: #de4840;
+  --color-neutral-300: #c6c6c6;
+  --color-red-700: #c7231a;
+
+  /* Typography */
+  /* Text Styles */
+
+  --text-preset-1: 16px;
+  --text-preset-2: 20px;
+  --text-preset-3: 34px;
+
+  /* Spacing */
+  --spacing-spacing-0: 0px;
+  --spacing-spacing-100: 8px;
+  --spacing-spacing-150: 12px;
+  --spacing-spacing-200: 16px;
+  --spacing-spacing-250: 20px;
+  --spacing-spacing-300: 24px;
+  --spacing-spacing-400: 32px;
+  --spacing-spacing-500: 40px;
+  --spacing-spacing-600: 48px;
+  --spacing-spacing-800: 64px;
+  --spacing-spacing-1000: 80px;
+  --spacing-spacing-025: 2px;
+  --spacing-spacing-050: 4px;
+  --spacing-spacing-075: 6px;
+  --spacing-spacing-125: 10px;
+}
